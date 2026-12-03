@@ -5,8 +5,8 @@
     "n_prev": 9,
     "n_curr": 9,
     "mean_prev": 9893508.677642798,
-    "mean_curr": 7612655.435973017,
-    "delta_pct": -23.054037915022192,
+    "mean_curr": 7275457.9771404425,
+    "delta_pct": -26.462307618111126,
     "p_value": null,
     "verdict": "INSUFFICIENT_DATA",
     "note": "missing or too few rawData samples; cannot bootstrap"
