@@ -1,0 +1,62 @@
+[
+  {
+    "benchmark": "net.bytebuddy.dynamic.loading.ClassLoadingStrategyBenchmark_allowExistingTypes.allowExistingTypesChildFirst",
+    "unit": "ops/s",
+    "n_prev": 9,
+    "n_curr": 9,
+    "mean_prev": 265122652.54617018,
+    "mean_curr": 269735160.2491378,
+    "delta_pct": 1.7397637126327377,
+    "p_value": null,
+    "verdict": "INSUFFICIENT_DATA",
+    "note": "missing or too few rawData samples; cannot bootstrap"
+  },
+  {
+    "benchmark": "net.bytebuddy.dynamic.loading.ClassLoadingStrategyBenchmark_allowExistingTypes.allowExistingTypesChildFirstPersistent",
+    "unit": "ops/s",
+    "n_prev": 9,
+    "n_curr": 9,
+    "mean_prev": 263980160.571427,
+    "mean_curr": 269838487.16204906,
+    "delta_pct": 2.21922987619251,
+    "p_value": null,
+    "verdict": "INSUFFICIENT_DATA",
+    "note": "missing or too few rawData samples; cannot bootstrap"
+  },
+  {
+    "benchmark": "net.bytebuddy.dynamic.loading.ClassLoadingStrategyBenchmark_allowExistingTypes.allowExistingTypesInjection",
+    "unit": "ops/s",
+    "n_prev": 9,
+    "n_curr": 9,
+    "mean_prev": 393374782.0483767,
+    "mean_curr": 396925525.06069016,
+    "delta_pct": 0.9026361562436963,
+    "p_value": null,
+    "verdict": "INSUFFICIENT_DATA",
+    "note": "missing or too few rawData samples; cannot bootstrap"
+  },
+  {
+    "benchmark": "net.bytebuddy.dynamic.loading.ClassLoadingStrategyBenchmark_allowExistingTypes.allowExistingTypesWrapper",
+    "unit": "ops/s",
+    "n_prev": 9,
+    "n_curr": 9,
+    "mean_prev": 262404158.62225136,
+    "mean_curr": 265015330.5764084,
+    "delta_pct": 0.9950954923378269,
+    "p_value": null,
+    "verdict": "INSUFFICIENT_DATA",
+    "note": "missing or too few rawData samples; cannot bootstrap"
+  },
+  {
+    "benchmark": "net.bytebuddy.dynamic.loading.ClassLoadingStrategyBenchmark_allowExistingTypes.allowExistingTypesWrapperPersistent",
+    "unit": "ops/s",
+    "n_prev": 9,
+    "n_curr": 9,
+    "mean_prev": 266632668.71027157,
+    "mean_curr": 269311982.0259334,
+    "delta_pct": 1.0048706066746884,
+    "p_value": null,
+    "verdict": "INSUFFICIENT_DATA",
+    "note": "missing or too few rawData samples; cannot bootstrap"
+  }
+]
