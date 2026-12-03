@@ -1,2 +1,0 @@
-/home/runner/work/byte-buddy/byte-buddy/sut/Abdel505/byte-buddy/byte-buddy-dep/src/main/java/net/bytebuddy/description/type/TypeDescription.java | AbstractBase.isAssignable(TypeDescription,TypeDescription,Set) | added
-/home/runner/work/byte-buddy/byte-buddy/sut/Abdel505/byte-buddy/byte-buddy-dep/src/main/java/net/bytebuddy/description/type/TypeDescription.java | AbstractBase.isAssignable(TypeDescription,TypeDescription) | modified
