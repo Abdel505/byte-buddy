@@ -24,6 +24,21 @@ on:
         description: "Smell templates per method: all, or the first N"
         type: string
         default: '2'
+      run_amber:
+        description: "Run the microbenchmarks with the AMBER server (1) or plain JMH (0)"
+        type: choice
+        options: ['0', '1']
+        default: '0'
+      amber_model:
+        description: "AMBER model (with run_amber = 1)"
+        type: choice
+        options: [oscnn, fcn, rocket]
+        default: oscnn
+      config_override:
+        description: "1 = accept new JMH settings as the baseline (once, after switching run_amber)"
+        type: choice
+        options: ['0', '1']
+        default: '0'
 
 jobs:
   smellbench:
@@ -38,4 +53,7 @@ jobs:
       pipeline_ref: update-4-test
       max_methods: ${{ inputs.max_methods || '2' }}
       max_templates: ${{ inputs.max_templates || '2' }}
+      run_amber: ${{ inputs.run_amber || '0' }}           # push runs: plain JMH
+      amber_model: ${{ inputs.amber_model || 'oscnn' }}
+      config_override: ${{ inputs.config_override || '0' }}
     secrets: inherit
