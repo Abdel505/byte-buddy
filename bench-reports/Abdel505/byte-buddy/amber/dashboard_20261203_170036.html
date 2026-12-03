@@ -1,0 +1,738 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AMBER Report - AdviceBenchmark_StackMapFrameHandler_Default_WithPreservedArguments_6380e28b</title>
+  <style>
+    :root{
+      --bg:#ffffff; --card:#ffffff; --border:#eaeaea; --muted:#6b7280; --text:#111827;
+      --pill:#fafafa; --pill-border:#e7e7e7;
+      --good:#0a7; --bad:#d33; --mid:#777;
+      --shadow:0 6px 22px rgba(0,0,0,.06); --radius:14px;
+    }
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;margin:24px;background:var(--bg);color:var(--text);}
+    .wrap{max-width:1100px;margin:0 auto;}
+    .topbar{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:14px;}
+    h1{font-size:22px;margin:0;letter-spacing:.2px;}
+    .subtitle{color:var(--muted);font-size:12px;margin-top:4px;}
+    .meta{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0;}
+    .pill{padding:6px 10px;border:1px solid var(--pill-border);border-radius:999px;font-size:12px;background:var(--pill);}
+    .grid{display:grid;grid-template-columns:1fr;gap:14px;}
+    .card{border:1px solid var(--border);border-radius:var(--radius);padding:14px;background:var(--card);box-shadow:var(--shadow);}
+    .muted{color:var(--muted);}
+    .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;font-size:12px;}
+    .title-row{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;}
+    h2{font-size:16px;margin:0;}
+    .kpi{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px;}
+    .kpi .pill{background:#fcfcfc;}
+    .sticky{border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;}
+    table{border-collapse:collapse;width:100%;}
+    th,td{border-bottom:1px solid #f0f0f0;padding:10px;text-align:left;vertical-align:top;}
+    th{background:#fafafa;font-weight:650;}
+    .right{text-align:right;}
+    .sticky thead th{position:sticky;top:0;z-index:1;}
+
+    .delta{font-weight:800;}
+    .delta.pos{color:var(--good);}
+    .delta.neg{color:var(--bad);}
+    .delta.zero{color:var(--mid);}
+
+    .rowhint{color:var(--muted);font-size:12px;margin-top:8px;}
+    .empty{padding:14px;border:1px dashed var(--border);border-radius:var(--radius);background:#fcfcfc;color:var(--muted);}
+    pre.debug{margin:0;padding:12px;border:1px solid var(--border);border-radius:var(--radius);background:#fcfcfc;overflow:auto;max-height:520px;}
+  </style>
+</head>
+
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <div>
+      <h1>AMBER Benchmark report</h1>
+      <div class="subtitle">Report locale (file:// OK) • JSON embeddato (niente fetch)</div>
+    </div>
+    <div class="meta">
+      <div class="pill">kind: <b>modified</b></div>
+      <div class="pill">sha: <b>76f6bda</b></div>
+      <div class="pill">ts: <b>20261203_170036</b></div>
+      <div class="pill">prod: <b>Advice</b></div>
+      <div class="pill">test: <b>AdviceBenchmark_StackMapFrameHandler_Default_WithPreservedArguments_6380e28b</b></div>
+    </div>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <div class="muted">Source JSON</div>
+      <div class="mono" style="margin-top:6px;">/home/runner/work/byte-buddy/byte-buddy/data/Abdel505/byte-buddy/jmh-result.json</div>
+
+      <div class="kpi">
+        <div class="pill">Formato: <b id="kpi-format">-</b></div>
+        <div class="pill">Righe: <b id="kpi-rows">-</b></div>
+        <div class="pill">Summary: <b id="kpi-summary">-</b></div>
+      </div>
+
+      <div class="rowhint">
+        In modified, se il compare è presente: mostro prev/curr/delta% (verde migliora, rosso peggiora).
+      </div>
+
+    </div>
+    <div class="rowhint" id="kpi-bootstrap-path" style="display:none;">
+      <span class="muted">Bootstrap JSON:</span> <span class="mono" id="boot-path"></span>
+    </div>
+
+    <!-- payload embed (NO fetch) -->
+    <script id="payload" type="text/plain">[
+  {
+    "sut_commit_id": "2901502",
+    "jmhVersion": "1.37",
+    "benchmark": "net.bytebuddy.asm.AdviceBenchmark_StackMapFrameHandler_Default_WithPreservedArguments_6380e28b.benchmarkTranslateFrame",
+    "mode": "thrpt",
+    "threads": 1,
+    "dynamicHaltHost": "localhost",
+    "dynamicHaltPort": "5001",
+    "dynamicHaltModel": "oscnn",
+    "forks": 3,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": [
+      [
+        500
+      ],
+      [
+        500
+      ],
+      [
+        500
+      ]
+    ],
+    "warmupTime": "100 ms",
+    "warmupBatchSize": 1,
+    "measurementIterations": 100,
+    "measurementTime": "100 ms",
+    "measurementBatchSize": 1,
+    "primaryMetric": {
+      "score": 7336492.588008879,
+      "scoreError": 28682.724905044728,
+      "scoreConfidence": [
+        7307809.863103834,
+        7365175.3129139235
+      ],
+      "scorePercentiles": {
+        "0.0": 5289873.6555882245,
+        "50.0": 7361619.577045835,
+        "90.0": 7382477.28971528,
+        "95.0": 7387518.615265844,
+        "99.0": 7394534.794438316,
+        "99.9": 7398584.238055404,
+        "99.99": 7398584.238055404,
+        "99.999": 7398584.238055404,
+        "99.9999": 7398584.238055404,
+        "100.0": 7398584.238055404
+      },
+      "scoreUnit": "ops/s",
+      "rawData": [
+        [
+          7351416.317398459,
+          7359203.211997089,
+          7389196.314420086,
+          7372503.789436747,
+          7382696.850390948,
+          7307775.418011414,
+          7327476.060428251,
+          7091215.960903847,
+          7370607.879885831,
+          7331485.574923058,
+          7373315.325801237,
+          7274947.291671442,
+          7281916.628145222,
+          7372763.585989439,
+          7365048.035721295,
+          7339600.90874475,
+          7357500.308991954,
+          7380950.699532453,
+          7380820.863478308,
+          7380092.480680273,
+          7388223.664652071,
+          7390935.425285052,
+          7397455.972023559,
+          7381325.359999927,
+          7383958.331745548,
+          7300797.936063274,
+          7384830.360225087,
+          7383361.7347833775,
+          7385095.148304803,
+          7365081.896521073,
+          7376310.497516406,
+          7382932.460997929,
+          7370915.734499927,
+          7382497.723939854,
+          7337589.245537705,
+          7381624.732397549,
+          7375481.39483681,
+          7088593.870601462,
+          7383456.719044793,
+          7375222.5145728085,
+          7390776.535400592,
+          7384643.255142868,
+          7362066.425402864,
+          7390829.48377027,
+          7302086.6844405625,
+          7357867.690422812,
+          7373609.382816911,
+          7049565.7869919315,
+          7386314.707446973,
+          7382020.307182707,
+          7375092.942580993,
+          7360043.448976684,
+          7385169.775268151,
+          7378006.07470892,
+          7352035.223125437,
+          7276081.128350024,
+          7371971.433628173,
+          7375472.535964507,
+          7370314.31515211,
+          7344954.214048816,
+          7388701.735075384,
+          7380073.985009241,
+          7381441.940367458,
+          7367444.818950318,
+          7328894.891937583,
+          7351293.529627161,
+          7376083.466692313,
+          7328325.446230852,
+          7398584.238055404,
+          7371928.582805229,
+          7367262.720993966,
+          7366344.070851459,
+          7382293.381694113,
+          7377949.5336898565,
+          7342070.22785667,
+          7347567.092596489,
+          7358138.658167422,
+          7373152.35495862,
+          7377005.532387059,
+          7358826.28286037,
+          7375133.738593171,
+          7354327.782338715,
+          7372800.116988143,
+          7376426.141827506,
+          7332236.210303291,
+          7344274.286766353,
+          7374575.179484979,
+          7357966.833977256,
+          7377358.578380207,
+          7356890.264054117,
+          7380203.236450397,
+          7366731.560211239,
+          7380937.626120634,
+          7334952.656002739,
+          7378687.876495284,
+          7289683.262215187,
+          7357350.78953913,
+          7363647.0347737875,
+          7390068.16018651,
+          7357086.747624326
+        ],
+        [
+          6038193.610561594,
+          7373641.012858362,
+          7282319.302233391,
+          7244745.691661227,
+          5289873.6555882245,
+          7335907.108380823,
+          7355008.883886258,
+          7297715.437046335,
+          7351022.134895371,
+          7342073.659854869,
+          7379622.821822419,
+          7379781.197997394,
+          7315061.678798845,
+          7372331.443464274,
+          7363036.805138764,
+          7256653.225778255,
+          7364822.415827591,
+          7327668.741909179,
+          7372553.779715737,
+          7372097.914453682,
+          7346603.070955998,
+          7378675.081602107,
+          7358010.27842616,
+          7382026.922309227,
+          7367014.349369168,
+          7309319.319700785,
+          7374967.097925012,
+          7330025.682014636,
+          7352674.441193118,
+          7057097.058356723,
+          7320965.38777823,
+          7362449.720077192,
+          7262843.165423759,
+          7358229.195112867,
+          7357393.312775916,
+          7235099.3192884,
+          7361818.810705735,
+          7373745.687687417,
+          7164650.440556843,
+          7351382.150621966,
+          7367402.564993298,
+          7277778.66579286,
+          7367897.674807174,
+          7369318.571297247,
+          7369413.895263215,
+          7361714.332050175,
+          7381803.424143966,
+          7371437.965309578,
+          7337787.268550841,
+          7378203.176723177,
+          7277044.61989506,
+          7364506.745134387,
+          7368957.811874765,
+          7354226.683910016,
+          7375668.457503615,
+          7349462.015128663,
+          7284373.757008869,
+          7356722.023742187,
+          7347650.451609552,
+          7375263.045114641,
+          7356759.348500954,
+          7377370.664963063,
+          7378353.324175864,
+          7376985.586602823,
+          7362414.574306524,
+          7344185.314326285,
+          7353103.09793216,
+          7326175.421962498,
+          7383360.293757917,
+          7385158.454083441,
+          7365554.355897931,
+          7373021.464841486,
+          7136390.455700593,
+          7364057.13771109,
+          7359577.559253435,
+          7339345.988729496,
+          7365652.24628867,
+          7331679.629508102,
+          7378354.653353864,
+          7373632.396525834,
+          7359063.639863951,
+          7394542.961346412,
+          7384477.974454393,
+          7357987.229666612,
+          7355341.751832452,
+          7320749.424962213,
+          7360772.852581762,
+          7338908.943421778,
+          7364548.98500784,
+          7294537.129265917,
+          7377791.522607862,
+          7381624.094563462,
+          7360607.187758308,
+          7360944.112031479,
+          7374293.807883781,
+          7372552.08060054,
+          7293235.587088951,
+          7332399.346584884,
+          7391606.983716669,
+          7390900.0618772935
+        ],
+        [
+          7296551.847452724,
+          7352555.819804809,
+          7347739.749702556,
+          7371963.493346519,
+          7367033.066282327,
+          7376328.524917193,
+          7366610.412915132,
+          7364413.603008523,
+          7375555.935106051,
+          7306616.719577727,
+          7371672.382037773,
+          7289831.489742126,
+          7353794.755784159,
+          7358029.40607228,
+          7339769.8851272855,
+          7366713.237584102,
+          7314193.405278824,
+          7344784.475323542,
+          7094663.191267428,
+          7364225.362326996,
+          7316889.787300106,
+          7354839.778195465,
+          7348084.761926752,
+          7273170.515646269,
+          7344467.825710305,
+          7361883.568934995,
+          7324532.005470002,
+          7351941.370894545,
+          7349455.006697581,
+          7367638.5494432375,
+          7320342.816228418,
+          7329542.435265629,
+          7389081.558315852,
+          7364689.861738999,
+          7382570.860219852,
+          7365112.546370264,
+          7342795.197606493,
+          7358948.140572611,
+          7367514.5831771055,
+          7393726.270536789,
+          7242398.330919011,
+          7348759.122192183,
+          7364519.147647969,
+          7353168.976561547,
+          7355906.714922552,
+          7360654.948953796,
+          7280723.320674135,
+          7313473.981869801,
+          7326596.878042056,
+          7359217.885872219,
+          7289414.235563067,
+          7362534.808163178,
+          7358181.790816622,
+          7367195.456937586,
+          7351509.390287138,
+          7373633.114988636,
+          7355578.8559802305,
+          7328752.837417178,
+          7350767.978765833,
+          7364405.472098366,
+          7301265.546966295,
+          7348377.463537482,
+          7354136.395387437,
+          7365520.334388574,
+          7330458.638189591,
+          7365352.004184387,
+          7362328.514139038,
+          7365848.16926543,
+          7359044.715581166,
+          7370479.758369938,
+          7310074.187092251,
+          7349345.145451175,
+          7301086.761925221,
+          7367160.96777903,
+          7358080.145199022,
+          7387581.978835259,
+          7359455.073698488,
+          7128465.448835158,
+          7337154.578857958,
+          7365564.65574973,
+          7336366.174908073,
+          7363558.471331142,
+          7370920.005229275,
+          7378129.1778016025,
+          7300229.446024467,
+          7358777.4117615,
+          7340882.932775861,
+          7312985.391966794,
+          7348265.5011746045,
+          7375909.916792231,
+          7318988.594572361,
+          7361902.519886572,
+          7341753.884772553,
+          7371775.91263007,
+          7351696.419716503,
+          7359885.765109302,
+          7344776.339822969,
+          7372258.39471205,
+          7361524.822041494,
+          7379103.421410771
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  }
+]</script>
+    <script id="payload_bootstrap" type="text/plain">{}</script>
+    <script id="payload_verdicts" type="text/plain">[
+  {
+    "benchmark": "net.bytebuddy.asm.AdviceBenchmark_StackMapFrameHandler_Default_WithPreservedArguments_6380e28b.benchmarkTranslateFrame",
+    "params": "{}",
+    "verdict": "REBASELINED",
+    "curr_forks": 3,
+    "curr_measurementIterations": 100,
+    "best_forks": 3,
+    "best_measurementIterations": 3
+  }
+]
+</script>
+
+    <div id="content" class="card"></div>
+
+    <noscript>
+      <div class="card"><b>Errore:</b> JavaScript è disabilitato nel browser.</div>
+    </noscript>
+  </div>
+</div>
+
+<script>
+  function fmt(n) {
+    if (n === null || n === undefined) return "-";
+    const num = Number(n);
+    if (Number.isNaN(num)) return "-";
+    const abs = Math.abs(num);
+    if (abs >= 1000) return num.toFixed(2);
+    if (abs >= 10) return num.toFixed(3);
+    return num.toFixed(6);
+  }
+  function fmtPct(n) {
+    if (n === null || n === undefined || Number.isNaN(n)) return "-";
+    const sign = (n > 0) ? "+" : "";
+    return sign + n.toFixed(3);
+  }
+  function classifyDelta(d) {
+    if (d === null || d === undefined || Number.isNaN(d)) return "zero";
+    if (d > 0) return "pos";
+    if (d < 0) return "neg";
+    return "zero";
+  }
+  function fmt2(n) {
+    if (n === null || n === undefined || Number.isNaN(n)) return "-";
+    return Number(n).toFixed(2);
+  }
+
+  function formatBootstrapResult(bootEntry) {
+    // Flat schema: { verdict, delta_pct, mean_prev, mean_curr, note, ... }
+    if (!bootEntry) return { text: 'no data', cls: 'zero' };
+    var verdict = bootEntry.verdict || 'INSUFFICIENT_DATA';
+    var delta = (typeof bootEntry.delta_pct === 'number') ? bootEntry.delta_pct : null;
+    if (verdict === 'INSUFFICIENT_DATA') {
+      return { text: 'insufficient data', cls: 'zero' };
+    }
+    if (verdict === 'NOT_SIGNIFICANT') {
+      return { text: 'no significant change (' + fmtPct(delta) + '%)', cls: 'zero' };
+    }
+    // SIGNIFICANT — avgt mode: delta_pct < 0 = curr faster = improvement
+    if (delta !== null) {
+      if (delta < 0) return { text: 'improvement: ' + fmtPct(delta) + '%', cls: 'pos' };
+      if (delta > 0) return { text: 'regression: +' + fmtPct(delta) + '%', cls: 'neg' };
+    }
+    return { text: verdict, cls: 'zero' };
+  }
+  function readJsonFromScript(id) {
+    const el = document.getElementById(id);
+    if (!el) return null;
+    const raw = (el.textContent || "").trim();
+    if (!raw) return null;
+    try { return JSON.parse(raw); } catch (_) { return null; }
+  }
+
+  function buildBootstrapMap(bootArr) {
+    // bootArr: [{ benchmark, bootstrap:{ok,ci95,...}, verdict }, ...]
+    const m = new Map();
+    if (!Array.isArray(bootArr)) return m;
+    for (const e of bootArr) {
+      const name = e && e.benchmark;
+      if (!name) continue;
+      m.set(name, e);
+    }
+    return m;
+  }
+  function buildVerdictMap(verdictArr) {
+    // verdictArr: [{ benchmark, verdict: NEW|MATCH|CONFIG_MISMATCH|REBASELINED, curr_forks, best_forks, ... }, ...]
+    const m = new Map();
+    if (!Array.isArray(verdictArr)) return m;
+    for (const e of verdictArr) {
+      const name = e && e.benchmark;
+      if (!name) continue;
+      m.set(name, e);
+    }
+    return m;
+  }
+  function formatConfigVerdict(v) {
+    if (!v) return null;
+    if (v.verdict === 'CONFIG_MISMATCH') {
+      return { text: 'config mismatch — comparison refused', cls: 'zero' };
+    }
+    if (v.verdict === 'REBASELINED') {
+      return { text: 'config overridden — comparison skipped', cls: 'zero' };
+    }
+    return null;
+  }
+  function renderAddedOrModified(jmhArr, bootstrapMap /* optional */, verdictMap /* optional */) {
+    const rows = jmhArr.map(x => {
+      const benchmark = x?.benchmark || "";
+      const score = x?.primaryMetric?.score;
+      const err   = x?.primaryMetric?.scoreError;
+      const unit  = x?.primaryMetric?.scoreUnit || "";
+      const bootE = bootstrapMap && benchmark ? bootstrapMap.get(benchmark) : null;
+      const verdictE = verdictMap && benchmark ? verdictMap.get(benchmark) : null;
+      return {
+        benchmark,
+        score, err, unit,
+        prev: bootE ? bootE.mean_prev : null,
+        curr: bootE ? bootE.mean_curr : score,
+        delta_pct: bootE ? bootE.delta_pct : null,
+        boot: bootE,
+        hasCmp: !!bootE,
+        configVerdict: formatConfigVerdict(verdictE)
+      };
+    }).sort((a,b) => (b.score ?? -Infinity) - (a.score ?? -Infinity));
+
+    const hasCompareCols = !!(bootstrapMap && bootstrapMap.size > 0);
+
+    return `
+      <div class="title-row">
+        <h2>Risultati</h2>
+        <div class="subtitle"> ${hasCompareCols ? "Mostro prev/curr dal compare. Il campo result usa il bootstrap (CI95)." : "Nessun compare agganciato."}</div>
+      </div>
+
+      ${rows.length ? `
+        <div class="sticky" style="margin-top:12px;">
+          <table>
+            <thead>
+                <tr>
+                  <th>benchmark</th>
+                  <th class="right">prev</th>
+                  <th class="right">curr</th>
+                  <th class="right">error</th>
+                  <th>unit</th>
+                  <th>result</th>
+                </tr>
+            </thead>
+            <tbody>
+  ${rows.map(r => {
+      // se il benchmark è nel compare => risultato bootstrap
+      if (r.hasCmp) {
+        const res = formatBootstrapResult(r.boot);
+        const cls = res.cls;
+        return `
+      <tr>
+        <td class="mono">${r.benchmark}</td>
+        <td class="right">${fmt(r.prev)}</td>
+        <td class="right">${fmt(r.curr)}</td>
+        <td class="right">${fmt(r.err)}</td>
+        <td>${r.unit}</td>
+        <td class="delta ${cls}">${res.text}</td>
+      </tr>
+    `;
+      }
+
+      // benchmark non presente nel compare: se config_guard ha un verdetto (CONFIG_MISMATCH/REBASELINED)
+      // lo mostro invece di un "-" muto; altrimenti è davvero un benchmark nuovo, nessuna baseline.
+      const cv = r.configVerdict;
+      return `
+  <tr>
+    <td class="mono">${r.benchmark}</td>
+    <td class="right">-</td>
+    <td class="right">${fmt(r.score)}</td>
+    <td class="right">${fmt(r.err)}</td>
+    <td>${r.unit}</td>
+    <td class="${cv ? 'delta ' + cv.cls : ''}">${cv ? cv.text : '-'}</td>
+  </tr>
+`;
+    }).join("")}
+</tbody>
+          </table>
+        </div>
+
+        <div class="rowhint">
+          <b>error</b> è l’incertezza stimata da JMH sullo score (es. intervallo/confidenza), non è “errore del programma”.
+        </div>
+      ` : `<div class="empty" style="margin-top:12px;">Nessun risultato nel JSON (array vuoto).</div>`}
+    `;
+  }
+
+  function renderCompareOnly(compareObj) {
+    const comps = (compareObj.comparisons || []).slice().sort((a,b) => (b.delta_pct ?? -Infinity) - (a.delta_pct ?? -Infinity));
+    return `
+      <div class="title-row">
+        <h2>Confronto (prev → curr)</h2>
+        <div class="subtitle">Delta%: verde = miglioramento, rosso = peggioramento</div>
+      </div>
+
+      <div class="sticky" style="margin-top:12px;">
+        <table>
+          <thead>
+            <tr>
+              <th>benchmark</th>
+              <th class="right">prev</th>
+              <th class="right">curr</th>
+              <th class="right">delta %</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${comps.map(c => {
+      const d = c?.delta_pct;
+      const cls = classifyDelta(d);
+      return `
+                <tr>
+                  <td class="mono">${c?.benchmark || ""}</td>
+                  <td class="right">${fmt(c?.prev)}</td>
+                  <td class="right">${fmt(c?.curr)}</td>
+                  <td class="right delta ${cls}">${fmtPct(d)}</td>
+                </tr>
+              `;
+    }).join("")}
+          </tbody>
+        </table>
+      </div>
+    `;
+  }
+
+  (function main() {
+    const content = document.getElementById("content");
+    const kpiFormat = document.getElementById("kpi-format");
+    const kpiRows = document.getElementById("kpi-rows");
+    const kpiSummary = document.getElementById("kpi-summary");
+
+    if (!content) { document.body.innerHTML = "<pre>ERRORE: #content non trovato</pre>"; return; }
+    content.innerHTML = `<div class="muted">Loading report...</div>`;
+
+    const kind = "modified";
+    const data = readJsonFromScript("payload");
+    const boot = readJsonFromScript("payload_bootstrap");
+    const verdicts = readJsonFromScript("payload_verdicts");
+
+    const bootPath = "";
+    if (bootPath && bootPath.trim().length > 0) {
+      const box = document.getElementById("kpi-bootstrap-path");
+      const span = document.getElementById("boot-path");
+      if (box && span) { box.style.display = "block"; span.textContent = bootPath; }
+    }
+
+    if (!data) {
+      kpiFormat.textContent = "empty/invalid";
+      kpiRows.textContent = "0";
+      kpiSummary.textContent = "-";
+      content.innerHTML = `<div class="empty"><b>Errore:</b> payload JSON vuoto o non parsabile</div>`;
+      return;
+    }
+
+    // Se il payload principale è già un compare object
+    const looksLikeCompare = (data && typeof data === "object" && !Array.isArray(data) && Array.isArray(data.comparisons));
+    if (looksLikeCompare || kind === "compare") {
+      kpiFormat.textContent = "compare object";
+      kpiRows.textContent = String((data.comparisons || []).length);
+      kpiSummary.textContent = `common=${data.common_count ?? "-"}`;
+      content.innerHTML = renderCompareOnly(data);
+      return;
+    }
+
+    // JMH array (added/modified)
+    if (Array.isArray(data)) {
+      const bootLooksOk = Array.isArray(boot);
+      const bootstrapMap = ((kind === "modified" || kind === "added") && bootLooksOk) ? buildBootstrapMap(boot) : null;
+      const verdictMap = Array.isArray(verdicts) ? buildVerdictMap(verdicts) : null;
+
+      content.innerHTML = renderAddedOrModified(data, bootstrapMap, verdictMap);
+      return;
+    }
+
+    // fallback debug
+    kpiFormat.textContent = "object/other";
+    kpiRows.textContent = (data && typeof data === "object") ? String(Object.keys(data).length) : "-";
+    kpiSummary.textContent = "debug";
+    content.innerHTML = `
+      <div class="title-row">
+        <h2>Payload (debug)</h2>
+        <div class="subtitle">Formato non previsto: lo mostro in chiaro</div>
+      </div>
+      <pre class="debug" style="margin-top:12px;">${JSON.stringify(data, null, 2)}</pre>
+    `;
+  })();
+</script>
+</body>
+</html>
