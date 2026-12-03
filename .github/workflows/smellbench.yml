@@ -9,7 +9,11 @@ on:
   workflow_dispatch:
     inputs:
       sut_ref:
-        description: "Commit to analyse (empty = latest master)"
+        description: "New commit to analyse (empty = latest master)"
+        type: string
+        default: ''
+      base_ref:
+        description: "Old commit to compare with (SHA, branch or tag; empty = the parent of the new commit)"
         type: string
         default: ''
       max_methods:
@@ -30,6 +34,7 @@ jobs:
       sut: Abdel505/byte-buddy  # SUT config: suts/Abdel505/byte-buddy.env in the pipeline repo
       sut_repo: ${{ github.repository }}
       sut_ref: ${{ inputs.sut_ref || github.sha }}
+      base_ref: ${{ inputs.base_ref || '' }}   # like compare <new> <old>; empty = parent
       pipeline_ref: update-4-test
       max_methods: ${{ inputs.max_methods || '2' }}
       max_templates: ${{ inputs.max_templates || '2' }}
