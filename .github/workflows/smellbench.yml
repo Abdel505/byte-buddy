@@ -27,7 +27,7 @@ jobs:
       contents: write           # job 2 pushes to the smellbench-results branch
     uses: Abdel505/SmellBenchPipeline/.github/workflows/build.yml@update-4-test
     with:
-      sut: raphw/byte-buddy     # SUT config: suts/raphw/byte-buddy.env in the pipeline repo
+      sut: Abdel505/byte-buddy  # SUT config: suts/Abdel505/byte-buddy.env in the pipeline repo
       sut_repo: ${{ github.repository }}
       sut_ref: ${{ inputs.sut_ref || github.sha }}
       pipeline_ref: update-4-test
