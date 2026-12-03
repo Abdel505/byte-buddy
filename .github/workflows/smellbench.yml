@@ -1,0 +1,36 @@
+name: SmellBench
+
+# Runs the SmellBench pipeline (github.com/Abdel505/SmellBenchPipeline) on every push to
+# master: detect changed methods → smell check (LLM) → filter → generate benchmarks →
+# run JMH. The pipeline state and reports are saved to this fork's smellbench-results branch.
+on:
+  push:
+    branches: [master]          # not smellbench-results: the pipeline pushes there itself
+  workflow_dispatch:
+    inputs:
+      sut_ref:
+        description: "Commit to analyse (empty = latest master)"
+        type: string
+        default: ''
+      max_methods:
+        description: "Methods to check with the LLM: all, or the first N"
+        type: string
+        default: '2'
+      max_templates:
+        description: "Smell templates per method: all, or the first N"
+        type: string
+        default: '2'
+
+jobs:
+  smellbench:
+    permissions:
+      contents: write           # job 2 pushes to the smellbench-results branch
+    uses: Abdel505/SmellBenchPipeline/.github/workflows/build.yml@update-4-test
+    with:
+      sut: raphw/byte-buddy     # SUT config: suts/raphw/byte-buddy.env in the pipeline repo
+      sut_repo: ${{ github.repository }}
+      sut_ref: ${{ inputs.sut_ref || github.sha }}
+      pipeline_ref: update-4-test
+      max_methods: ${{ inputs.max_methods || '2' }}
+      max_templates: ${{ inputs.max_templates || '2' }}
+    secrets: inherit
