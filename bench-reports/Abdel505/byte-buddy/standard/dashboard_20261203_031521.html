@@ -52,9 +52,9 @@
       <div class="subtitle">Report locale (file:// OK) • JSON embeddato (niente fetch)</div>
     </div>
     <div class="meta">
-      <div class="pill">kind: <b>added</b></div>
-      <div class="pill">sha: <b>0f0ff21</b></div>
-      <div class="pill">ts: <b>20261203_030338</b></div>
+      <div class="pill">kind: <b>modified</b></div>
+      <div class="pill">sha: <b>d43a9cb</b></div>
+      <div class="pill">ts: <b>20261203_031521</b></div>
       <div class="pill">prod: <b>Advice</b></div>
       <div class="pill">test: <b>AdviceBenchmark_StackMapFrameHandler_Default_WithPreservedArguments_6380e28b</b></div>
     </div>
@@ -83,7 +83,7 @@
     <!-- payload embed (NO fetch) -->
     <script id="payload" type="text/plain">[
   {
-    "sut_commit_id": "d5f017f",
+    "sut_commit_id": "5b00565",
     "jmhVersion": "1.37",
     "benchmark": "net.bytebuddy.asm.AdviceBenchmark_StackMapFrameHandler_Default_WithPreservedArguments_6380e28b.benchmarkTranslateFrame",
     "mode": "thrpt",
@@ -101,56 +101,70 @@
     "measurementTime": "1 s",
     "measurementBatchSize": 1,
     "primaryMetric": {
-      "score": 9893508.677642798,
-      "scoreError": 195834.4499244692,
+      "score": 5936559.896009747,
+      "scoreError": 308394.19834291056,
       "scoreConfidence": [
-        9697674.227718329,
-        10089343.127567267
+        5628165.697666836,
+        6244954.094352658
       ],
       "scorePercentiles": {
-        "0.0": 9722824.279444573,
-        "50.0": 9932186.95467876,
-        "90.0": 10021537.502221461,
-        "95.0": 10021537.502221461,
-        "99.0": 10021537.502221461,
-        "99.9": 10021537.502221461,
-        "99.99": 10021537.502221461,
-        "99.999": 10021537.502221461,
-        "99.9999": 10021537.502221461,
-        "100.0": 10021537.502221461
+        "0.0": 5685186.144856712,
+        "50.0": 6006804.177491336,
+        "90.0": 6142078.056799267,
+        "95.0": 6142078.056799267,
+        "99.0": 6142078.056799267,
+        "99.9": 6142078.056799267,
+        "99.99": 6142078.056799267,
+        "99.999": 6142078.056799267,
+        "99.9999": 6142078.056799267,
+        "100.0": 6142078.056799267
       },
       "scoreUnit": "ops/s",
       "rawData": [
         [
-          9722824.279444573,
-          9755397.45326367,
-          9780976.563633658
+          5685186.144856712,
+          6006804.177491336,
+          6020620.825546752
         ],
         [
-          10021537.502221461,
-          10016222.483966308,
-          9996865.239487382
+          5765085.251382715,
+          5787000.368931957,
+          5769751.758209971
         ],
         [
-          9951034.104304617,
-          9932186.95467876,
-          9864533.517784761
+          6142078.056799267,
+          6141173.919699984,
+          6111338.5611690255
         ]
       ]
     },
     "secondaryMetrics": {}
   }
 ]</script>
-    <script id="payload_bootstrap" type="text/plain">{}</script>
+    <script id="payload_bootstrap" type="text/plain">[
+  {
+    "benchmark": "net.bytebuddy.asm.AdviceBenchmark_StackMapFrameHandler_Default_WithPreservedArguments_6380e28b.benchmarkTranslateFrame",
+    "unit": "ops/s",
+    "n_prev": 9,
+    "n_curr": 9,
+    "mean_prev": 9893508.677642798,
+    "mean_curr": 5936559.896009747,
+    "delta_pct": -39.995404164095035,
+    "p_value": null,
+    "verdict": "INSUFFICIENT_DATA",
+    "note": "missing or too few rawData samples; cannot bootstrap"
+  }
+]
+</script>
     <script id="payload_verdicts" type="text/plain">[
   {
     "benchmark": "net.bytebuddy.asm.AdviceBenchmark_StackMapFrameHandler_Default_WithPreservedArguments_6380e28b.benchmarkTranslateFrame",
     "params": "{}",
-    "verdict": "NEW",
+    "verdict": "MATCH",
     "curr_forks": 3,
     "curr_measurementIterations": 3,
-    "best_forks": null,
-    "best_measurementIterations": null
+    "best_forks": 3,
+    "best_measurementIterations": 3
   }
 ]
 </script>
@@ -377,12 +391,12 @@
     if (!content) { document.body.innerHTML = "<pre>ERRORE: #content non trovato</pre>"; return; }
     content.innerHTML = `<div class="muted">Loading report...</div>`;
 
-    const kind = "added";
+    const kind = "modified";
     const data = readJsonFromScript("payload");
     const boot = readJsonFromScript("payload_bootstrap");
     const verdicts = readJsonFromScript("payload_verdicts");
 
-    const bootPath = "";
+    const bootPath = "/home/runner/work/byte-buddy/byte-buddy/bench-reports/Abdel505/byte-buddy/standard/bootstrap_latest.json";
     if (bootPath && bootPath.trim().length > 0) {
       const box = document.getElementById("kpi-bootstrap-path");
       const span = document.getElementById("boot-path");
