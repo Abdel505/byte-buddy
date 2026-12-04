@@ -1,0 +1,14 @@
+[
+  {
+    "benchmark": "net.bytebuddy.asm.AdviceBenchmark_StackMapFrameHandler_Default_WithPreservedArguments_6380e28b.benchmarkTranslateFrame",
+    "unit": "ops/s",
+    "n_prev": 300,
+    "n_curr": 300,
+    "mean_prev": 7336492.588008881,
+    "mean_curr": 7296173.5579298735,
+    "delta_pct": -0.5495681975458754,
+    "p_value": 0.0528,
+    "verdict": "NOT_SIGNIFICANT",
+    "note": null
+  }
+]

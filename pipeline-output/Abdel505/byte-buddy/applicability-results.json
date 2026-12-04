@@ -3,7 +3,9 @@
     "class_id": "C1",
     "file_path": "/home/runner/work/byte-buddy/byte-buddy/sut/Abdel505/byte-buddy/byte-buddy-dep/src/main/java/net/bytebuddy/asm/Advice.java",
     "method_signature": "StackMapFrameHandler$Default$WithPreservedArguments$WithArgumentCopy.translateFrame(MethodVisitor,int,int,Object[],int,Object[])",
-    "applicable_families": [],
+    "applicable_families": [
+      "F2"
+    ],
     "templates_checked": [
       "F1",
       "F2"

@@ -2,10 +2,10 @@
   {
     "benchmark": "net.bytebuddy.asm.AdviceBenchmark_StackMapFrameHandler_Default_WithPreservedArguments_6380e28b.benchmarkTranslateFrame",
     "params": "{}",
-    "verdict": "REBASELINED",
+    "verdict": "MATCH",
     "curr_forks": 3,
     "curr_measurementIterations": 100,
     "best_forks": 3,
-    "best_measurementIterations": 3
+    "best_measurementIterations": 100
   }
 ]

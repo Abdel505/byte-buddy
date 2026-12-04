@@ -7,19 +7,19 @@ details  : pipeline-output/Abdel505/byte-buddy/smells.log
 == [1/1] Advice :: StackMapFrameHandler$Default$WithPreservedArguments$WithArgumentCopy.translateFrame(MethodVisitor,int,int,Object[],int,Object[])
 raw answer: {
   "family_id": "F1",
-  "reasoning": "The loops copy all elements (for-each over parameters, initialTypes, preMethodTypes) without a predicate or early exit; they are required for building the array, not redundant search, so the pattern does not apply",
+  "reasoning": "Method contains only full-array construction loops (e.g., for (TypeDescription typeDescription : initialTypes) ...) without a predicate or early‑exit flag; no redundant search-like scan is present.",
   "applicable": false,
-  "reason": "No search-like loop without break/return; loops serve necessary aggregation"
+  "reason": "No search loop missing break/return; loops serve required data collection."
 }
-F1 reasoning: The loops copy all elements (for-each over parameters, initialTypes, preMethodTypes) without a predicate or early exit; they are required for building the array, not redundant search, so the pattern does not apply
+F1 reasoning: Method contains only full-array construction loops (e.g., for (TypeDescription typeDescription : initialTypes) ...) without a predicate or early‑exit flag; no redundant search-like scan is present.
 F1 Redundant computation: no (1s)
 raw answer: {
   "family_id": "F2",
-  "reasoning": "No identical pure sub‑expressions are evaluated multiple times within a single condition, loop header, or iteration; repeated calls like instrumentedMethod.isStatic() occur in separate statements, not matching the redundant‑computation pattern.",
-  "applicable": false,
-  "reason": "Repeated method calls (e.g., instrumentedMethod.isStatic()) are in distinct statements, not within one control step, so no hoistable redundancy"
+  "reasoning": "The method calls `instrumentedMethod.isConstructor()` and `instrumentedMethod.getParameters().size()` are evaluated more than once without any intervening mutation of `instrumentedMethod` (e.g., first in `if (instrumentedMethod.isConstructor()) { … }` and later in `if (instrumentedMethod.isConstructor() && … instrumentedMethod.getParameters().size() + 1) { … }`). These pure, side‑effect‑free calls are redundant and could be hoisted into a local variable.",
+  "applicable": true,
+  "reason": "Repeated pure calls to instrumentedMethod.isConstructor() and instrumentedMethod.getParameters().size() without mutation"
 }
-F2 reasoning: No identical pure sub‑expressions are evaluated multiple times within a single condition, loop header, or iteration; repeated calls like instrumentedMethod.isStatic() occur in separate statements, not matching the redundant‑computation pattern.
-F2 Redundant computation: no (2s)
-clean
-OK Done in 9s — 0 smelly · 1 clean · 0 failed (1 method(s) × 2 template(s))
+F2 reasoning: The method calls `instrumentedMethod.isConstructor()` and `instrumentedMethod.getParameters().size()` are evaluated more than once without any intervening mutation of `instrumentedMethod` (e.g., first in `if (instrumentedMethod.isConstructor()) { … }` and later in `if (instrumentedMethod.isConstructor() && … instrumentedMethod.getParameters().size() + 1) { … }`). These pure, side‑effect‑free calls are redundant and could be hoisted into a local variable.
+F2 Redundant computation: MATCH (3s) Repeated pure calls to instrumentedMethod.isConstructor() and instrume
+smelly: F2
+OK Done in 10s — 1 smelly · 0 clean · 0 failed (1 method(s) × 2 template(s))
